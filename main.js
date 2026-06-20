@@ -6,7 +6,7 @@ const projects = [
     description: "A multi-criteria decision support system for identifying optimal data center locations",
     i18nKey: "dclocate",
     techStack: ["React", "Vite", "TypeScript", "FastAPI", "PostgreSQL", "PostGIS", "Redis", "Mapbox GL"],
-    url: "https://github.com/Azmvv/dclocate"
+    url: "https://github.com/Azmvv/aboutdclocate"
   },
   {
     name: "YFinance Analyzer",
