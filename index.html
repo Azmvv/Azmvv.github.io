@@ -3,278 +3,817 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Murshud Azimov — Pentester & Fullstack Web Developer. Cybersecurity specialist and software engineer building secure, user-friendly applications.">
-  <meta name="keywords" content="Murshud Azimov, pentester, fullstack developer, web developer, cybersecurity, portfolio, penetration testing, React, Python, FastAPI, Node.js">
-  <meta name="author" content="Murshud Azimov">
+
+  <!-- Primary meta -->
+  <title data-i18n="metaTitle">Azmvv — Full-Stack Developer &amp; Junior Penetration Tester</title>
+  <meta name="description" content="Portfolio of Azmvv — Full-Stack Developer and Junior Penetration Tester building resilient web systems, geospatial backends, and security-hardened infrastructure." data-i18n-content="metaDescription">
+  <meta name="author" content="Azmvv">
+  <meta name="theme-color" content="#0b0f19" id="meta-theme-color">
+  <meta name="color-scheme" content="dark light">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://murshud.dev/">
+  <link rel="canonical" href="https://azmvv.github.io/">
 
-  <!-- Open Graph / Social Media -->
+  <!-- Open Graph / social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Murshud.dev — Pentester & Fullstack Web Developer">
-  <meta property="og:description" content="Cybersecurity specialist and software engineer building secure, user-friendly applications.">
-  <meta property="og:url" content="https://murshud.dev/">
-  <meta property="og:site_name" content="Murshud.dev">
-  <meta property="og:locale" content="en_US">
-
-  <!-- Twitter Card -->
+  <meta property="og:title" content="Azmvv — Full-Stack Developer &amp; Junior Penetration Tester" data-i18n-content="metaTitle">
+  <meta property="og:description" content="Portfolio of Azmvv — Full-Stack Developer and Junior Penetration Tester building resilient web systems, geospatial backends, and security-hardened infrastructure." data-i18n-content="metaDescription">
+  <meta property="og:url" content="https://azmvv.github.io/">
+  <meta property="og:site_name" content="Azmvv">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Murshud.dev — Pentester & Fullstack Web Developer">
-  <meta name="twitter:description" content="Cybersecurity specialist and software engineer building secure, user-friendly applications.">
+  <meta name="twitter:title" content="Azmvv — Full-Stack Developer &amp; Junior Penetration Tester" data-i18n-content="metaTitle">
+  <meta name="twitter:description" content="Portfolio of Azmvv — Full-Stack Developer and Junior Penetration Tester building resilient web systems, geospatial backends, and security-hardened infrastructure." data-i18n-content="metaDescription">
 
-  <title>Murshud.dev — Pentester & Fullstack Web Developer</title>
-  <link rel="stylesheet" href="style.css">
+  <!-- Apply saved theme + language before first paint to prevent flashes -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var savedTheme = localStorage.getItem('theme');
+        var theme = savedTheme === 'light' || savedTheme === 'dark'
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        root.setAttribute('data-theme', theme);
+        var themeMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeMeta) themeMeta.setAttribute('content', theme === 'light' ? '#f3f6fb' : '#0b0f19');
+        var savedLang = localStorage.getItem('lang');
+        if (savedLang === 'en' || savedLang === 'ru' || savedLang === 'az') root.setAttribute('lang', savedLang);
+      } catch (e) {
+        root.setAttribute('data-theme', 'dark');
+      }
+      // Flag JS support before first paint so scroll-reveal never hides content without JS
+      root.classList.add('js');
+    })();
+  </script>
+
+  <!-- Inline SVG favicon: no extra request, no asset path to maintain -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f19'/%3E%3Cpath d='M18 21l13 11-13 11' fill='none' stroke='%233b82f6' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M35 43h12' stroke='%23f8fafc' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Typography: Plus Jakarta Sans (UI) + JetBrains Mono (code, metrics, labels) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
 
-  <!-- Structured Data (JSON-LD) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Murshud Azimov",
-    "url": "https://Azmvv.github.io",
-    "jobTitle": "Pentester & Fullstack Web Developer",
+    "name": "Azmvv",
+    "alternateName": "Murshud Azimov",
+    "url": "https://azmvv.github.io/",
+    "jobTitle": "Full-Stack Developer & Junior Penetration Tester",
+    "email": "mailto:murshudazimov1@gmail.com",
     "alumniOf": {
       "@type": "CollegeOrUniversity",
       "name": "Western Caspian University"
     },
-    "sameAs": [
-      "https://github.com/Azmvv"
-    ],
-    "knowsAbout": ["Penetration Testing", "Web Development", "Cybersecurity", "React", "Python", "FastAPI", "Node.js"]
+    "sameAs": ["https://github.com/Azmvv"],
+    "knowsAbout": ["Full-Stack Development", "Penetration Testing", "PostgreSQL", "PostGIS", "Redis", "Next.js", "Python", "Docker", "Cloudflare", "Network Reconnaissance"]
   }
   </script>
 </head>
 <body>
-  <!-- Navbar -->
-  <nav class="navbar" role="navigation" aria-label="Ana navigasyon">
-    <div class="navbar-inner">
-      <a href="#" class="nav-brand">Murshud</a>
-      <div class="nav-links">
-        <a href="#hero" data-i18n="navHome">Home</a>
-        <a href="#projects" data-i18n="navProjects">Projects</a>
-        <a href="#skills" data-i18n="navSkills">Skills</a>
-        <a href="#certificates" data-i18n="navCertificates">Certificates</a>
-      </div>
+  <a class="skip-link" href="#main" data-i18n="skipToMain">Skip to main content</a>
+
+  <!-- Ambient page glow + blueprint grid -->
+  <div class="ambient" aria-hidden="true"></div>
+
+  <!-- Inline SVG icon sprite (no icon CDN, no external requests) -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5"/><path d="M12 19h8"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 7.5 7.4 5.3a2 2 0 0 0 2.2 0l7.4-5.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21.5s7.5-3.7 7.5-9.5V5.6L12 2.5 4.5 5.6V12c0 5.8 7.5 9.5 7.5 9.5Z"/><path d="m9 11.8 2.1 2.1 4-4.2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V5.5"/><path d="M4 12v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V12"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.6 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12.2V17c0 1.66 2.69 3 6 3s6-1.34 6-3v-4.8"/><path d="M22 10v5"/></symbol>
+    <symbol id="i-workflow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7"/><path d="m8.3 7 7.5 3.9"/><path d="m8.3 17 7.5-3.9"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
+
+  <!-- =========================================================
+       Top navigation
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary" data-i18n-aria="navAria">
+      <a class="brand" href="#top" aria-label="azmvv@portfolio — back to top" data-i18n-aria="brandAria">
+        <span class="brand-user">azmvv</span><span class="brand-host">@portfolio</span><span class="brand-colon" aria-hidden="true">:</span><span class="brand-path">~</span><span class="brand-prompt">$</span>
+      </a>
+
       <div class="nav-right">
-        <div class="lang-selector">
-          <button class="lang-btn active" data-lang="en" type="button">EN</button>
-          <button class="lang-btn" data-lang="ru" type="button">RU</button>
-          <button class="lang-btn" data-lang="az" type="button">AZ</button>
+        <div class="nav-links">
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#stack" data-i18n="navStack">Stack</a>
+          <a href="#education" data-i18n="navEducation">Education</a>
+          <a href="#courses" data-i18n="navCourses">Courses</a>
+          <a href="#certificates" data-i18n="navCertificates">Certificates</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
         </div>
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" data-i18n-aria="themeToggle" type="button">
-        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="5"></circle>
-          <line x1="12" y1="1" x2="12" y2="3"></line>
-          <line x1="12" y1="21" x2="12" y2="23"></line>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-          <line x1="1" y1="12" x2="3" y2="12"></line>
-          <line x1="21" y1="12" x2="23" y2="12"></line>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-      </button>
+
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+            <button class="lang-btn is-active" type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
+            <button class="lang-btn" type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+            <button class="lang-btn" type="button" data-lang="az" lang="az" aria-pressed="false" aria-label="Azərbaycanca">AZ</button>
+          </div>
+
+          <button class="tool-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" data-theme-toggle>
+            <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+            <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+          </button>
+
+          <button class="kbd-btn" id="palette-open" type="button" aria-haspopup="dialog" aria-controls="palette" aria-label="Open command palette (Ctrl+K)" data-i18n-aria="paletteOpenAria">
+            <svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg>
+            <span>Ctrl K</span>
+          </button>
+        </div>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <!-- Main Content -->
-  <main class="main-content">
-    <div class="bento-grid">
+  <main class="container" id="main">
 
-      <!-- Hero Card (2 sütun genişlik) -->
-      <section class="bento-card card-wide" id="hero" aria-label="Introduction">
-        <div class="hero-content">
-          <div class="hero-text">
-            <p class="hero-greeting" data-i18n="heroGreeting">Hey, I'm</p>
-            <h1 class="hero-name">Murshud Azimov</h1>
-            <p class="hero-title" data-i18n="heroTitle">Pentester & Fullstack Web Developer</p>
-            <p class="hero-desc" data-i18n="heroDesc">I build secure and user-friendly applications. Passionate about cybersecurity and web development.</p>
+    <!-- =========================================================
+         Hero + live status / telemetry
+         ========================================================= -->
+    <section class="bento-grid hero-grid" aria-label="Introduction">
+      <article class="bento-card hero-card col-8 reveal" id="top" data-spotlight aria-labelledby="hero-name">
+        <div class="hero-copy">
+          <p class="hero-eyebrow mono"><span class="eyebrow-prompt" aria-hidden="true">$</span> whoami</p>
+          <h1 class="hero-name" id="hero-name">Azmvv<span class="hero-dot" aria-hidden="true">.</span></h1>
+          <p class="hero-role" data-i18n-html="heroRoleHtml">Full-Stack Developer <span class="role-amp">&amp;</span> Junior Penetration Tester</p>
+          <p class="hero-summary" data-i18n="heroSummary">I build resilient web systems, geospatial backends, and security-hardened infrastructure. I work like an attacker and ship like an engineer — mapping failure points first, then designing the data layer, API, and deployment to hold under pressure.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="heroExplore">Explore Architecture</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/Azmvv" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+              GitHub
+            </a>
           </div>
-          <div class="hero-avatar">
-            <div class="avatar-placeholder" aria-label="Profil fotoğrafı">
-              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                <circle cx="12" cy="7" r="4"></circle>
-              </svg>
+        </div>
+
+        <!-- Decorative request-path blueprint (hidden below 1120px) -->
+        <svg class="hero-blueprint" viewBox="0 0 244 244" role="img" aria-label="Request path blueprint: Cloudflare edge, FastAPI and Next.js API, Redis cache, and PostgreSQL with PostGIS." data-i18n-aria="blueprintAria">
+          <text class="bp-caption" x="24" y="13" data-i18n="bpCaption">REQUEST PATH</text>
+          <path class="bp-line" d="M122 68V192"/>
+          <circle class="bp-node" cx="122" cy="75" r="2.5"/>
+          <circle class="bp-node" cx="122" cy="129" r="2.5"/>
+          <circle class="bp-node" cx="122" cy="183" r="2.5"/>
+          <g class="bp-layer bp-layer--active">
+            <rect x="24" y="28" width="196" height="40" rx="10"/>
+            <circle class="bp-bullet" cx="38" cy="48" r="3"/>
+            <text class="bp-key" x="50" y="51.5" data-i18n="bpEdge">EDGE</text>
+            <text class="bp-val" x="206" y="51.5" text-anchor="end">Cloudflare</text>
+          </g>
+          <g class="bp-layer">
+            <rect x="24" y="82" width="196" height="40" rx="10"/>
+            <circle class="bp-bullet" cx="38" cy="102" r="3"/>
+            <text class="bp-key" x="50" y="105.5" data-i18n="bpApi">API</text>
+            <text class="bp-val" x="206" y="105.5" text-anchor="end">FastAPI · Next.js</text>
+          </g>
+          <g class="bp-layer">
+            <rect x="24" y="136" width="196" height="40" rx="10"/>
+            <circle class="bp-bullet" cx="38" cy="156" r="3"/>
+            <text class="bp-key" x="50" y="159.5" data-i18n="bpCache">CACHE</text>
+            <text class="bp-val" x="206" y="159.5" text-anchor="end">Redis</text>
+          </g>
+          <g class="bp-layer">
+            <rect x="24" y="190" width="196" height="40" rx="10"/>
+            <circle class="bp-bullet" cx="38" cy="210" r="3"/>
+            <text class="bp-key" x="50" y="213.5" data-i18n="bpData">DATA</text>
+            <text class="bp-val" x="206" y="213.5" text-anchor="end">PostgreSQL · PostGIS</text>
+          </g>
+        </svg>
+      </article>
+
+      <aside class="bento-card status-card col-4 reveal" aria-labelledby="status-heading" data-spotlight>
+        <div class="status-head">
+          <h2 class="card-kicker mono" id="status-heading"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="statusTitle">Live Telemetry</span></h2>
+          <span class="status-zone mono">Asia/Baku</span>
+        </div>
+
+        <div class="status-clock">
+          <time class="clock" id="baku-clock">--:--:--</time>
+          <p class="clock-meta mono">
+            <span id="baku-date" data-i18n="bakuLocalTime">Baku local time</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <span>UTC+4</span>
+          </p>
+        </div>
+
+        <div class="status-detail">
+          <p class="avail">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="statusAvailable">Available for Full-Stack &amp; Security Roles</span>
+          </p>
+
+          <div class="focus">
+            <h3 class="focus-title mono" data-i18n="statusFocus">Current Focus</h3>
+            <ul class="focus-list">
+              <li>
+                <span class="focus-idx mono" aria-hidden="true">01</span>
+                <span class="focus-name" data-i18n="focus1">Systems Architecture</span>
+                <svg class="icon focus-icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+              </li>
+              <li>
+                <span class="focus-idx mono" aria-hidden="true">02</span>
+                <span class="focus-name" data-i18n="focus2">Workflow Automation</span>
+                <svg class="icon focus-icon" aria-hidden="true"><use href="#i-workflow"></use></svg>
+              </li>
+              <li>
+                <span class="focus-idx mono" aria-hidden="true">03</span>
+                <span class="focus-name" data-i18n="focus3">Self-Hosted Infra</span>
+                <svg class="icon focus-icon" aria-hidden="true"><use href="#i-server"></use></svg>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </section>
+    <!-- =========================================================
+         Selected projects — Problem → Architecture → Result
+         ========================================================= -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <span class="section-index mono" aria-hidden="true">01</span>
+          <h2 class="section-title" id="projects-heading" data-i18n="projectsTitle">Selected Projects</h2>
+        </div>
+        <p class="section-meta mono" data-i18n-html="projectsMetaHtml">Problem <span class="arrow" aria-hidden="true">→</span><span class="sr-only">to</span> Architecture <span class="arrow" aria-hidden="true">→</span><span class="sr-only">to</span> Result</p>
+      </header>
+
+      <div class="bento-grid projects-grid">
+
+        <!-- 01 · dclocate.com -->
+        <article class="bento-card project-card project-card--featured col-7 reveal" data-spotlight aria-labelledby="project-dclocate">
+          <header class="project-head">
+            <div class="project-id mono">
+              <span class="project-index">01</span>
+              <span class="project-sep" aria-hidden="true">/</span>
+              <span class="project-type" data-i18n="p1Type">Geospatial Data Platform</span>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- About Card -->
-      <section class="bento-card" id="about" aria-label="About Me">
-        <h2 class="card-title">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-          <span data-i18n="aboutTitle">About Me</span>
-        </h2>
-        <p class="about-text" data-i18n="aboutText">I'm a passionate developer specializing in cybersecurity and web development. I love building secure, user-friendly applications and exploring new technologies.</p>
-        <div class="social-links">
-          <a href="https://github.com/Azmvv" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </section>
-
-      <!-- Middle Row: Code Stack + Projects + Education/Courses -->
-      <div class="middle-row">
-
-      <!-- Code Stack Card -->
-      <section class="bento-card" id="code-stack" aria-label="Code Stack">
-        <h2 class="card-title">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-          <span data-i18n="codeStack">Code Stack</span>
-        </h2>
-        <div class="code-stack-container" id="code-stack-bars">
-          <!-- Rendered by JS -->
-        </div>
-      </section>
-
-      <!-- Projects Card -->
-      <section class="bento-card" id="projects" aria-label="Projects">
-        <h2 class="card-title">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
-          <span data-i18n="projectsTitle">Projects</span>
-        </h2>
-        <div class="projects-container" id="projects-container">
-          <!-- Rendered by JS -->
-        </div>
-      </section>
-
-      <!-- Right column: Education + Courses stacked -->
-      <div class="middle-col-right">
-        <!-- Education Card -->
-        <section class="bento-card" id="education" aria-label="Education">
-          <h2 class="card-title">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
-            <span data-i18n="educationTitle">Education</span>
-          </h2>
-          <div class="education-content">
-            <div class="education-icon">🎓</div>
-            <h3 class="education-university" data-i18n="university">Western Caspian University</h3>
-            <p class="education-degree" data-i18n="degree">Bachelor of Computer Science</p>
-            <p class="education-date">2023 September —</p>
-          </div>
-        </section>
-
-        <!-- Courses Card -->
-        <section class="bento-card" id="courses" aria-label="Courses">
-          <h2 class="card-title">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-            <span data-i18n="coursesTitle">Courses</span>
-          </h2>
-          <div class="courses-list">
-            <div class="course-item-compact">
-              <span class="course-icon-sm">🛡️</span>
-              <div>
-                <p class="course-name-sm" data-i18n="course1Name">Millisec Academy — Red Team</p>
-                <p class="course-date-sm">2023 June — 2024 Feb</p>
-              </div>
+            <div class="project-links">
+              <a class="link-chip mono" href="https://dclocate.com" target="_blank" rel="noopener noreferrer" aria-label="dclocate.com — live site (opens in new tab)" data-i18n-aria="p1LiveAria">
+                <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+                <span data-i18n="p1Live">Live</span>
+                <svg class="icon link-chip-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/Azmvv/aboutdclocate" target="_blank" rel="noopener noreferrer" aria-label="dclocate.com source on GitHub (opens in new tab)" data-i18n-aria="p1GitHubAria" title="aboutdclocate on GitHub">
+                <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+              </a>
             </div>
-            <div class="course-item-compact">
-              <span class="course-icon-sm">💻</span>
-              <div>
-                <p class="course-name-sm" data-i18n="course2Name">Peerstack Academy — Fullstack Web Development</p>
-                <p class="course-date-sm">2025 October — 2026 April</p>
-              </div>
+          </header>
+
+          <h3 class="project-title" id="project-dclocate">dclocate.com</h3>
+
+          <dl class="par">
+            <div class="par-row par-row--problem">
+              <dt class="par-label mono" data-i18n="parProblem">Problem</dt>
+              <dd data-i18n-html="p1ProblemHtml">A 221 MB <code>.shp</code> dataset threatened query bottlenecks for an interactive site-selection platform.</dd>
             </div>
-          </div>
-        </section>
+            <div class="par-row par-row--architecture">
+              <dt class="par-label mono" data-i18n="parArchitecture">Architecture</dt>
+              <dd data-i18n="p1Architecture">A PostgreSQL/PostGIS spatial indexing pipeline, a Redis caching layer, and a Docker Compose deployment sitting behind Cloudflare.</dd>
+            </div>
+            <div class="par-row par-row--result">
+              <dt class="par-label mono" data-i18n="parResult">Result</dt>
+              <dd data-i18n="p1Result">The full 221 MB dataset is served without query bottlenecks, with cache-backed reads and a reproducible, edge-fronted deployment.</dd>
+            </div>
+          </dl>
+
+          <ul class="stat-row" aria-label="dclocate.com at a glance" data-i18n-aria="p1StatsAria">
+            <li><span class="stat-value mono">221 MB</span><span class="stat-label mono" data-i18n="p1Stat1">.shp dataset</span></li>
+            <li><span class="stat-value mono">PostGIS</span><span class="stat-label mono" data-i18n="p1Stat2">spatial index</span></li>
+            <li><span class="stat-value mono">Redis</span><span class="stat-label mono" data-i18n="p1Stat3">cache layer</span></li>
+          </ul>
+
+          <ul class="tags" aria-label="Technologies used" data-i18n-aria="tagsAria">
+            <li class="tag mono">PostgreSQL</li>
+            <li class="tag mono">PostGIS</li>
+            <li class="tag mono">Redis</li>
+            <li class="tag mono">Docker Compose</li>
+            <li class="tag mono">Cloudflare</li>
+          </ul>
+        </article>
+
+        <!-- 02 · Earthquake API -->
+        <article class="bento-card project-card col-5 reveal" data-spotlight aria-labelledby="project-earthquake">
+          <header class="project-head">
+            <div class="project-id mono">
+              <span class="project-index">02</span>
+              <span class="project-sep" aria-hidden="true">/</span>
+              <span class="project-type" data-i18n="p2Type">High-Throughput REST Service</span>
+            </div>
+          </header>
+
+          <h3 class="project-title" id="project-earthquake" data-i18n="p2Title">Earthquake API</h3>
+
+          <dl class="par">
+            <div class="par-row par-row--problem">
+              <dt class="par-label mono" data-i18n="parProblem">Problem</dt>
+              <dd data-i18n="p2Problem">Clients needed fast, authenticated access to paginated seismic feeds without hammering the origin.</dd>
+            </div>
+            <div class="par-row par-row--architecture">
+              <dt class="par-label mono" data-i18n="parArchitecture">Architecture</dt>
+              <dd data-i18n="p2Architecture">A Next.js API backend with OAuth authentication, Redis response caching, paginated endpoints, and full Swagger/OpenAPI documentation.</dd>
+            </div>
+            <div class="par-row par-row--result">
+              <dt class="par-label mono" data-i18n="parResult">Result</dt>
+              <dd data-i18n="p2Result">Cache-backed responses and a self-documenting API contract, built to stay responsive under high-throughput traffic.</dd>
+            </div>
+          </dl>
+
+          <ul class="tags" aria-label="Technologies used" data-i18n-aria="tagsAria">
+            <li class="tag mono">Next.js</li>
+            <li class="tag mono">OAuth</li>
+            <li class="tag mono">Redis Cache</li>
+            <li class="tag mono">Swagger / OpenAPI</li>
+          </ul>
+        </article>
+
+        <!-- 03 · LSTM Financial Asset Forecaster -->
+        <article class="bento-card project-card col-5 reveal" data-spotlight aria-labelledby="project-lstm">
+          <header class="project-head">
+            <div class="project-id mono">
+              <span class="project-index">03</span>
+              <span class="project-sep" aria-hidden="true">/</span>
+              <span class="project-type" data-i18n="p3Type">ML Time-Series Pipeline</span>
+            </div>
+            <div class="project-links">
+              <a class="icon-btn" href="https://github.com/Azmvv/YFinance-Analyzer" target="_blank" rel="noopener noreferrer" aria-label="LSTM forecaster source on GitHub — YFinance-Analyzer (opens in new tab)" data-i18n-aria="p3GitHubAria" title="YFinance-Analyzer on GitHub">
+                <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+              </a>
+            </div>
+          </header>
+
+          <h3 class="project-title" id="project-lstm" data-i18n="p3Title">LSTM Financial Asset Forecaster</h3>
+
+          <dl class="par">
+            <div class="par-row par-row--problem">
+              <dt class="par-label mono" data-i18n="parProblem">Problem</dt>
+              <dd data-i18n="p3Problem">Turning raw market history into forward-looking forecasts required a repeatable ingest, train, and predict pipeline.</dd>
+            </div>
+            <div class="par-row par-row--architecture">
+              <dt class="par-label mono" data-i18n="parArchitecture">Architecture</dt>
+              <dd data-i18n="p3Architecture">A Python LSTM forecasting engine ingesting Yahoo Finance market data, paired with a Next.js analytical frontend.</dd>
+            </div>
+            <div class="par-row par-row--result">
+              <dt class="par-label mono" data-i18n="parResult">Result</dt>
+              <dd data-i18n="p3Result">An end-to-end time-series workflow that turns live market data into interactive, visual asset forecasts.</dd>
+            </div>
+          </dl>
+
+          <ul class="tags" aria-label="Technologies used" data-i18n-aria="tagsAria">
+            <li class="tag mono">Python</li>
+            <li class="tag mono">LSTM</li>
+            <li class="tag mono">yfinance</li>
+            <li class="tag mono">Next.js</li>
+            <li class="tag mono">Time-Series</li>
+          </ul>
+        </article>
+
+        <!-- 04 · Systems & Security Tooling -->
+        <article class="bento-card project-card col-7 reveal" data-spotlight aria-labelledby="project-tooling">
+          <header class="project-head">
+            <div class="project-id mono">
+              <span class="project-index">04</span>
+              <span class="project-sep" aria-hidden="true">/</span>
+              <span class="project-type" data-i18n="p4Type">Low-Level &amp; Recon Labs</span>
+            </div>
+            <div class="project-links">
+              <a class="icon-btn" href="https://github.com/Azmvv/PortScanner" target="_blank" rel="noopener noreferrer" aria-label="Port scanner utility source on GitHub (opens in new tab)" data-i18n-aria="p4GitHubAria" title="PortScanner on GitHub">
+                <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+              </a>
+            </div>
+          </header>
+
+          <h3 class="project-title" id="project-tooling" data-i18n="p4Title">Systems &amp; Security Tooling</h3>
+
+          <dl class="par">
+            <div class="par-row par-row--problem">
+              <dt class="par-label mono" data-i18n="parProblem">Problem</dt>
+              <dd data-i18n="p4Problem">Reconnaissance and ledger fundamentals are best understood by building the primitives instead of only operating off-the-shelf tools.</dd>
+            </div>
+            <div class="par-row par-row--architecture">
+              <dt class="par-label mono" data-i18n="parArchitecture">Architecture</dt>
+              <dd data-i18n-html="p4ArchitectureHtml"><code>my_blockchain</code>, a custom blockchain ledger implemented in C/Ruby, alongside JavaScript and Bash network reconnaissance and port-scanning utilities.</dd>
+            </div>
+            <div class="par-row par-row--result">
+              <dt class="par-label mono" data-i18n="parResult">Result</dt>
+              <dd data-i18n="p4Result">Working low-level tooling for host discovery, port scanning, and ledger assembly — a foundation that sharpens how I audit and harden production stacks.</dd>
+            </div>
+          </dl>
+
+          <ul class="tags" aria-label="Technologies used" data-i18n-aria="tagsAria">
+            <li class="tag mono">C</li>
+            <li class="tag mono">Ruby</li>
+            <li class="tag mono">JavaScript</li>
+            <li class="tag mono">Bash</li>
+            <li class="tag mono" data-i18n="tagRecon">Network Recon</li>
+          </ul>
+        </article>
+
       </div>
-
-      </div><!-- end middle-row -->
-
-      <!-- Skills Card -->
-      <section class="bento-card card-wide" id="skills" aria-label="Skills">
-        <h2 class="card-title">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-          <span data-i18n="skillsTitle">Skills</span>
-        </h2>
-        <div class="skills-container">
-          <div class="skill-category">
-            <h3 class="skill-category-title" data-i18n="securityTools">🛡️ Security Tools</h3>
-            <div class="skill-pills">
-              <span class="skill-pill pill-security">Nmap</span>
-              <span class="skill-pill pill-security"><img src="https://cdn.simpleicons.org/portswigger/FF6633" width="16" height="16" alt="Burp Suite"> Burp Suite</span>
-              <span class="skill-pill pill-security"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="16" height="16" alt="Wireshark"> Wireshark</span>
-              <span class="skill-pill pill-security"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="16" height="16" alt="Metasploit"> Metasploit</span>
-              <span class="skill-pill pill-security"><img src="https://cdn.simpleicons.org/owasp/000000" width="16" height="16" alt="OWASP ZAP"> OWASP ZAP</span>
-              <span class="skill-pill pill-security">Nessus</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3 class="skill-category-title" data-i18n="webDev">🌐 Web Development</h3>
-            <div class="skill-pills">
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/react/61DAFB" width="16" height="16" alt="React"> React</span>
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="16" height="16" alt="Next.js"> Next.js</span>
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="16" height="16" alt="Node.js"> Node.js</span>
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/fastapi/009688" width="16" height="16" alt="FastAPI"> FastAPI</span>
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/express/000000" width="16" height="16" alt="Express"> Express</span>
-              <span class="skill-pill pill-web"><img src="https://cdn.simpleicons.org/html5/E34F26" width="16" height="16" alt="HTML5"> HTML5</span>
-              <span class="skill-pill pill-web">CSS3</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3 class="skill-category-title" data-i18n="progLangs">💻 Programming Languages</h3>
-            <div class="skill-pills">
-              <span class="skill-pill pill-lang"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" alt="Python"> Python</span>
-              <span class="skill-pill pill-lang"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="16" height="16" alt="JavaScript"> JavaScript</span>
-              <span class="skill-pill pill-lang"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" alt="TypeScript"> TypeScript</span>
-              <span class="skill-pill pill-lang"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="16" height="16" alt="Bash"> Bash</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3 class="skill-category-title" data-i18n="tools">🔧 Tools</h3>
-            <div class="skill-pills">
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/docker/2496ED" width="16" height="16" alt="Docker"> Docker</span>
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/git/F05032" width="16" height="16" alt="Git"> Git</span>
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/linux/FCC624" width="16" height="16" alt="Linux"> Linux</span>
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16" height="16" alt="PostgreSQL"> PostgreSQL</span>
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/redis/FF4438" width="16" height="16" alt="Redis"> Redis</span>
-              <span class="skill-pill pill-tools"><img src="https://cdn.simpleicons.org/mapbox/000000" width="16" height="16" alt="Mapbox"> Mapbox</span>
-            </div>
-          </div>
+    </section>
+    <!-- =========================================================
+         Technical stack — four domains
+         ========================================================= -->
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <span class="section-index mono" aria-hidden="true">02</span>
+          <h2 class="section-title" id="stack-heading" data-i18n="stackTitle">Technical Stack</h2>
         </div>
-      </section>
+        <p class="section-meta mono" data-i18n="stackMeta">04 domains · 29 tools</p>
+      </header>
 
-      <!-- Certificates Card -->
-      <section class="bento-card card-wide" id="certificates" aria-label="Certificates">
-        <h2 class="card-title">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-          <span data-i18n="certificatesTitle">Certificates</span>
-        </h2>
-        <div class="certificates-grid" id="certificates-grid">
-          <!-- Rendered by JS -->
+      <article class="bento-card stack-card reveal" data-spotlight aria-label="Technical stack by domain" data-i18n-aria="stackAria">
+        <div class="stack-grid">
+
+          <div class="stack-group">
+            <div class="stack-group-head">
+              <span class="stack-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-cpu"></use></svg></span>
+              <h3 class="stack-group-title" data-i18n="stackBackend">Backend &amp; Systems</h3>
+              <span class="stack-count mono" aria-hidden="true">08</span>
+            </div>
+            <ul class="pills" aria-label="Backend and systems technologies" data-i18n-aria="stackBackendAria">
+              <li class="pill mono">Python</li>
+              <li class="pill mono">FastAPI</li>
+              <li class="pill mono">Node.js</li>
+              <li class="pill mono">C</li>
+              <li class="pill mono">Java</li>
+              <li class="pill mono">Bash</li>
+              <li class="pill mono">Ruby</li>
+              <li class="pill mono">Go</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <div class="stack-group-head">
+              <span class="stack-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+              <h3 class="stack-group-title" data-i18n="stackFrontend">Frontend</h3>
+              <span class="stack-count mono" aria-hidden="true">06</span>
+            </div>
+            <ul class="pills" aria-label="Frontend technologies" data-i18n-aria="stackFrontendAria">
+              <li class="pill mono">Next.js</li>
+              <li class="pill mono">React</li>
+              <li class="pill mono">Three.js / WebGL</li>
+              <li class="pill mono">HTML5 / CSS3 / Vanilla JS</li>
+              <li class="pill mono">SvelteKit</li>
+              <li class="pill mono">TypeScript</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <div class="stack-group-head">
+              <span class="stack-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></span>
+              <h3 class="stack-group-title" data-i18n="stackData">Data &amp; Infrastructure</h3>
+              <span class="stack-count mono" aria-hidden="true">06</span>
+            </div>
+            <ul class="pills" aria-label="Data and infrastructure technologies" data-i18n-aria="stackDataAria">
+              <li class="pill mono">PostgreSQL / PostGIS</li>
+              <li class="pill mono">Redis</li>
+              <li class="pill mono">SQLite</li>
+              <li class="pill mono">Docker</li>
+              <li class="pill mono">Linux</li>
+              <li class="pill mono">Cloudflare</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <div class="stack-group-head">
+              <span class="stack-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+              <h3 class="stack-group-title" data-i18n="stackSecurity">Security</h3>
+              <span class="stack-count mono" aria-hidden="true">09</span>
+            </div>
+            <ul class="pills" aria-label="Security skills and tools" data-i18n-aria="stackSecurityAria">
+              <li class="pill mono">Web App Pentesting</li>
+              <li class="pill mono">Nmap</li>
+              <li class="pill mono">Network Recon</li>
+              <li class="pill mono">WireGuard</li>
+              <li class="pill mono">Nessus</li>
+              <li class="pill mono">Burp Suite</li>
+              <li class="pill mono">OWASP ZAP</li>
+              <li class="pill mono">Metasploit</li>
+              <li class="pill mono">Wireshark</li>
+            </ul>
+          </div>
+
         </div>
-      </section>
+      </article>
+    </section>
 
-    </div>
+    <!-- =========================================================
+         03 · Education
+         ========================================================= -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <span class="section-index mono" aria-hidden="true">03</span>
+          <h2 class="section-title" id="education-heading" data-i18n="educationTitle">Education</h2>
+        </div>
+        <p class="section-meta mono" data-i18n="eduMeta">Academic background</p>
+      </header>
+
+      <div class="bento-grid">
+        <article class="bento-card edu-card col-12 reveal" data-spotlight aria-labelledby="edu-degree">
+          <div class="edu-layout">
+            <span class="edu-icon" aria-hidden="true">
+              <svg class="icon" aria-hidden="true"><use href="#i-grad"></use></svg>
+            </span>
+
+            <div class="edu-main">
+              <p class="edu-kicker mono" data-i18n="eduDegreeKicker">Degree</p>
+              <h3 class="edu-degree" id="edu-degree" data-i18n="eduDegree">Bachelor of Computer Science</h3>
+              <p class="edu-school" data-i18n="university">Western Caspian University</p>
+            </div>
+
+            <div class="edu-aside">
+              <span class="date-badge mono">
+                <span class="date-dot" aria-hidden="true"></span>
+                <time datetime="2023-09" data-i18n-date="month-year">Sep 2023</time>
+                <span class="date-sep" aria-hidden="true">—</span>
+                <span data-i18n="eduPresent">Present</span>
+              </span>
+              <span class="tag mono" data-i18n="eduField">Computer Science</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 · Courses
+         ========================================================= -->
+    <section class="section" id="courses" aria-labelledby="courses-heading">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <span class="section-index mono" aria-hidden="true">04</span>
+          <h2 class="section-title" id="courses-heading" data-i18n="coursesTitle">Courses</h2>
+        </div>
+        <p class="section-meta mono" data-i18n="coursesMeta">02 programs</p>
+      </header>
+
+      <div class="bento-grid">
+        <article class="bento-card course-card col-6 reveal" data-spotlight aria-labelledby="course-red-team">
+          <header class="course-head">
+            <div class="course-id">
+              <span class="course-icon" aria-hidden="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+              </span>
+              <span class="issuer-tag mono">Millisec Academy</span>
+            </div>
+            <span class="date-badge mono">
+              <time datetime="2023-06" data-i18n-date="month-year">Jun 2023</time>
+              <span class="date-sep" aria-hidden="true">—</span>
+              <time datetime="2024-02" data-i18n-date="month-year">Feb 2024</time>
+            </span>
+          </header>
+          <h3 class="course-title" id="course-red-team" data-i18n="course1Title">Red Team</h3>
+        </article>
+
+        <article class="bento-card course-card col-6 reveal" data-spotlight aria-labelledby="course-fullstack">
+          <header class="course-head">
+            <div class="course-id">
+              <span class="course-icon" aria-hidden="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+              </span>
+              <span class="issuer-tag mono">Peerstack Academy</span>
+            </div>
+            <span class="date-badge mono">
+              <time datetime="2025-10" data-i18n-date="month-year">Oct 2025</time>
+              <span class="date-sep" aria-hidden="true">—</span>
+              <time datetime="2026-04" data-i18n-date="month-year">Apr 2026</time>
+            </span>
+          </header>
+          <h3 class="course-title" id="course-fullstack" data-i18n="course2Title">Fullstack Web Development</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 · Certificates (originals in Certficates/)
+         ========================================================= -->
+    <section class="section" id="certificates" aria-labelledby="certificates-heading">
+      <header class="section-head reveal">
+        <div class="section-head-main">
+          <span class="section-index mono" aria-hidden="true">05</span>
+          <h2 class="section-title" id="certificates-heading" data-i18n="certificatesTitle">Certificates</h2>
+        </div>
+        <p class="section-meta mono" data-i18n="certsMeta">07 certificates · select to preview</p>
+      </header>
+
+      <article class="bento-card cert-board col-12 reveal" data-spotlight aria-label="Certificates gallery" data-i18n-aria="certsAria">
+        <ul class="cert-grid">
+
+          <!-- Qwasar Silicon Valley · Introduction to Software Engineering, Level I -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/Arc_01.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Introduction to Software Engineering certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="certArcTitle">
+              <img src="Certficates/Arc_01.jpeg" alt="Qwasar Silicon Valley certificate — Introduction to Software Engineering, awarded to Murshud Azimov" width="1600" height="765" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="certArcTitle" data-i18n-issuer="Qwasar Silicon Valley">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">Qwasar Silicon Valley</span>
+                <time class="cert-date mono" datetime="2026-02-02" data-i18n-date="day-month-year">02 Feb 2026</time>
+              </div>
+              <h3 class="cert-title" data-i18n="certArcTitle">Introduction to Software Engineering</h3>
+              <p class="cert-foot mono" data-i18n-html="cert1Foot">Level I <span aria-hidden="true">·</span> 16 projects in C</p>
+            </div>
+          </li>
+
+          <!-- Qwasar Silicon Valley · Introduction to Software Engineering, Level II -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/Arc_02.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Introduction to Software Engineering certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="certArcTitle">
+              <img src="Certficates/Arc_02.jpeg" alt="Qwasar Silicon Valley certificate — Introduction to Software Engineering, awarded to Murshud Azimov" width="1600" height="608" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="certArcTitle" data-i18n-issuer="Qwasar Silicon Valley">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">Qwasar Silicon Valley</span>
+                <time class="cert-date mono" datetime="2026-02-20" data-i18n-date="day-month-year">20 Feb 2026</time>
+              </div>
+              <h3 class="cert-title" data-i18n="certArcTitle">Introduction to Software Engineering</h3>
+              <p class="cert-foot mono" data-i18n-html="cert2Foot">Level II <span aria-hidden="true">·</span> 25 projects in C</p>
+            </div>
+          </li>
+
+          <!-- Qwasar Silicon Valley · Introduction to Fullstack Development -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/Fullstack.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Introduction to Fullstack Development certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="cert3Title">
+              <img src="Certficates/Fullstack.jpeg" alt="Qwasar Silicon Valley certificate — Introduction to Fullstack Development, awarded to Murshud Azimov" width="1280" height="522" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="cert3Title" data-i18n-issuer="Qwasar Silicon Valley">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">Qwasar Silicon Valley</span>
+                <time class="cert-date mono" datetime="2025-10-24" data-i18n-date="day-month-year">24 Oct 2025</time>
+              </div>
+              <h3 class="cert-title" data-i18n="cert3Title">Introduction to Fullstack Development</h3>
+              <p class="cert-foot mono" data-i18n-html="cert3Foot">15 projects in JavaScript</p>
+            </div>
+          </li>
+
+          <!-- Google Cloud · Google Cloud Fundamentals: Core Infrastructure -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/Google_Cloud.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Google Cloud Fundamentals: Core Infrastructure certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="cert4Title">
+              <img src="Certficates/Google_Cloud.jpeg" alt="Google Cloud certificate — Google Cloud Fundamentals: Core Infrastructure, awarded to Murshud Azimov" width="1051" height="802" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="cert4Title" data-i18n-issuer="Google Cloud">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">Google Cloud</span>
+                <time class="cert-date mono" datetime="2025-05-30" data-i18n-date="day-month-year">30 May 2025</time>
+              </div>
+              <h3 class="cert-title" data-i18n="cert4Title">Google Cloud Fundamentals: Core Infrastructure</h3>
+              <a class="cert-verify mono" href="https://www.coursera.org/verify/WM539VO37KEZ" target="_blank" rel="noopener noreferrer" aria-label="Verify Google Cloud Fundamentals: Core Infrastructure certificate on Coursera (opens in new tab)" data-i18n-aria="certVerifyAria" data-i18n-arg="cert4Title"><span data-i18n="certVerify">Verify on Coursera</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+
+          <!-- IBM · Introduction to Cybersecurity Essentials -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/IBM_Cyber.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Introduction to Cybersecurity Essentials certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="cert5Title">
+              <img src="Certficates/IBM_Cyber.jpeg" alt="IBM certificate — Introduction to Cybersecurity Essentials, awarded to Murshud Azimov" width="1047" height="807" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="cert5Title" data-i18n-issuer="IBM">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">IBM</span>
+                <time class="cert-date mono" datetime="2025-05-30" data-i18n-date="day-month-year">30 May 2025</time>
+              </div>
+              <h3 class="cert-title" data-i18n="cert5Title">Introduction to Cybersecurity Essentials</h3>
+              <a class="cert-verify mono" href="https://www.coursera.org/verify/0BQQ6CCL54MS" target="_blank" rel="noopener noreferrer" aria-label="Verify Introduction to Cybersecurity Essentials certificate on Coursera (opens in new tab)" data-i18n-aria="certVerifyAria" data-i18n-arg="cert5Title"><span data-i18n="certVerify">Verify on Coursera</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+
+          <!-- IBM · Incident Response and Digital Forensics -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/IBM_IR.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open Incident Response and Digital Forensics certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="cert6Title">
+              <img src="Certficates/IBM_IR.jpeg" alt="IBM certificate — Incident Response and Digital Forensics, awarded to Murshud Azimov" width="1066" height="822" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="cert6Title" data-i18n-issuer="IBM">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">IBM</span>
+                <time class="cert-date mono" datetime="2025-10-05" data-i18n-date="day-month-year">05 Oct 2025</time>
+              </div>
+              <h3 class="cert-title" data-i18n="cert6Title">Incident Response and Digital Forensics</h3>
+              <a class="cert-verify mono" href="https://www.coursera.org/verify/7EBMU2N2HRPC" target="_blank" rel="noopener noreferrer" aria-label="Verify Incident Response and Digital Forensics certificate on Coursera (opens in new tab)" data-i18n-aria="certVerifyAria" data-i18n-arg="cert6Title"><span data-i18n="certVerify">Verify on Coursera</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+
+          <!-- Codio · Bash Scripting and System Configuration (same vertical card as the other six) -->
+          <li class="cert-item">
+            <a class="cert-preview" href="Certficates/codio.png" target="_blank" rel="noopener noreferrer" aria-label="Open Bash Scripting and System Configuration certificate image in a new tab" data-i18n-aria="certPreviewAria" data-i18n-arg="cert7Title">
+              <img src="Certficates/codio.png" alt="Codio certificate — Bash Scripting and System Configuration, awarded to Murshud Azimov" width="1178" height="911" loading="lazy" decoding="async" data-i18n-alt="certAltTpl" data-i18n-arg="cert7Title" data-i18n-issuer="Codio">
+              <span class="cert-zoom" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="issuer-tag mono">Codio</span>
+                <time class="cert-date mono" datetime="2025-06-16" data-i18n-date="day-month-year">16 Jun 2025</time>
+              </div>
+              <h3 class="cert-title" data-i18n="cert7Title">Bash Scripting and System Configuration</h3>
+              <a class="cert-verify mono" href="https://www.coursera.org/verify/R1ZCSJ352N3Z" target="_blank" rel="noopener noreferrer" aria-label="Verify Bash Scripting and System Configuration certificate on Coursera (opens in new tab)" data-i18n-aria="certVerifyAria" data-i18n-arg="cert7Title"><span data-i18n="certVerify">Verify on Coursera</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+
+        </ul>
+      </article>
+    </section>
   </main>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer" data-i18n-aria="lightboxLabel" hidden>
-    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
-    <div class="lightbox-content">
-      <button class="lightbox-close" id="lightbox-close" aria-label="Close" data-i18n-aria="closeLabel" type="button">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-      </button>
-      <img class="lightbox-image" id="lightbox-image" src="" alt="" />
+  <!-- =========================================================
+       Contact + footer
+       ========================================================= -->
+  <footer class="site-footer" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <article class="bento-card contact-card reveal" data-spotlight>
+        <div class="contact-copy">
+          <p class="card-kicker mono"><span class="kicker-index" aria-hidden="true">06</span> <span data-i18n="contactKicker">Contact</span></p>
+          <h2 class="contact-title" id="contact-heading" data-i18n="contactTitle">Have a system to ship — or harden?</h2>
+          <p class="contact-text" data-i18n="contactText">I'm open to full-stack and security roles. Email is the fastest way to reach me; the button copies my address in one click.</p>
+        </div>
+
+        <div class="contact-actions">
+          <button class="btn btn-primary copy-btn" id="copy-email" type="button" data-email="murshudazimov1@gmail.com" aria-label="Copy email address murshudazimov1@gmail.com to clipboard" data-i18n-aria="copyEmailAria">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+            <span class="copy-btn-email">murshudazimov1@gmail.com</span>
+            <span class="copy-btn-hint mono" aria-hidden="true">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              <span class="copy-btn-hint-text">Copy</span>
+            </span>
+          </button>
+          <a class="btn btn-ghost" href="https://github.com/Azmvv" target="_blank" rel="noopener noreferrer" aria-label="github.com/Azmvv — opens in a new tab">
+            <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+            <span>github.com/Azmvv</span>
+            <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </article>
+
+      <div class="footer-bar">
+        <p class="footer-note">© <span id="year">2026</span> <span data-i18n="footerNoteText">Azmvv. Static, zero-build, and deployed on GitHub Pages.</span></p>
+        <a class="footer-top mono" href="#top"><span data-i18n="backToTop">Back to top</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast confirmation (aria-live polite) -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="icon toast-icon" aria-hidden="true"><use href="#i-check"></use></svg>
+    <span id="toast-text"></span>
+  </div>
+
+  <!-- =========================================================
+       Terminal command palette (Ctrl+K / Cmd+K)
+       ========================================================= -->
+  <div class="palette-overlay" id="palette" hidden>
+    <div class="palette" role="dialog" aria-modal="true" aria-labelledby="palette-title">
+      <div class="palette-bar">
+        <span class="palette-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="palette-title mono" id="palette-title" data-i18n="paletteTitle">azmvv@portfolio: ~ — command palette</span>
+        <button class="palette-close" type="button" aria-label="Close command palette" data-palette-close data-i18n-aria="paletteCloseAria">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+
+      <div class="palette-input-row">
+        <label class="sr-only" for="palette-input" data-i18n="paletteSearchLabel">Search commands</label>
+        <span class="palette-prompt mono" aria-hidden="true">azmvv@portfolio:~$</span>
+        <input class="palette-input mono" id="palette-input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-activedescendant="" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type a command…" data-i18n-placeholder="palettePlaceholder">
+      </div>
+
+      <ul class="palette-list" id="palette-list" role="listbox" aria-label="Commands" data-i18n-aria="paletteListAria"></ul>
+      <p class="palette-empty mono" id="palette-empty" hidden></p>
+
+      <div class="palette-foot mono" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="paletteNav">navigate</span></span>
+        <span><kbd>↵</kbd> <span data-i18n="paletteRun">run</span></span>
+        <span><kbd>esc</kbd> <span data-i18n="paletteClose">close</span></span>
+      </div>
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p class="footer-copyright">© 2026 Murshud Azimov — All rights reserved.</p>
-  </footer>
-
-  <script src="i18n.js"></script>
-  <script src="main.js"></script>
+  <script src="i18n.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
